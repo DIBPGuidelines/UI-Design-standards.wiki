@@ -1,5 +1,5 @@
 [[Introduction|Introduction]]
-* Style
+[[Style|Style]] 
 * Layout
 * Components
 * Patterns
